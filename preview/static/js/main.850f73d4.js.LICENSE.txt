@@ -1,0 +1,280 @@
+/*!
+	Copyright (c) 2018 Jed Watson.
+	Licensed under the MIT License (MIT), see
+	http://jedwatson.github.io/classnames
+*/
+
+/*!
+     *\brief Align all item to the bottom position of bounds
+     *
+     */
+
+/*!
+     *\brief Align all item to the center horizontal position of bounds
+     *
+     */
+
+/*!
+     *\brief Align all item to the center vertical position of bounds
+     *
+     */
+
+/*!
+     *\brief Align all item to the left bounds
+     *
+     */
+
+/*!
+     *\brief Align all item to the right bounds
+     *
+     */
+
+/*!
+     *\brief Align all item to the top position of bounds
+     *
+     */
+
+/*!
+     *\brief Apply a relative rotation to all items in selection
+     * The funtion apply a rotation given by the angle formed by the 2 vectors :
+     * center -> startpt
+     * center -> endpt
+     * 
+     *\param startpt the start point
+     *\param endpt the end point
+     *
+     */
+
+/*!
+     *\brief Bring all item in selection to front (z order)
+     *
+     */
+
+/*!
+     *\brief Clear the current selection
+     *
+     */
+
+/*!
+     *\brief Compute the minimum rectangle containing all items in selection
+     *
+     */
+
+/*!
+     *\brief Create the minimum rectangle including all items in selection
+     *
+     */
+
+/*!
+     *\brief Delete all items in selection from the paper canvas
+     *
+     */
+
+/*!
+     *\brief Dispatch all items evenly on horizontal axis
+     *
+     */
+
+/*!
+     *\brief Dispatch all items evenly on vertical axis
+     *
+     */
+
+/*!
+     *\brief Hide the selection
+     *
+     */
+
+/*!
+     *\brief Return the angle of the selection
+     *
+     */
+
+/*!
+     *\brief Return the number of item in selection
+     *
+     *\return 0 or selection item number
+     */
+
+/*!
+     *\brief Return the scale of the selection
+     *
+     */
+
+/*!
+     *\brief Return the scale of the selection in percent
+     *
+     */
+
+/*!
+     *\brief Return the selected item array
+     *
+     */
+
+/*!
+     *\brief Return the top left position of the selection rectangle
+     *
+     *\return A paper point with the top left position of the selection rectangle. Otherwise the Point(0,0).
+     */
+
+/*!
+     *\brief Send the selection to the back in Z order
+     *
+     */
+
+/*!
+     *\brief Test if a point is contain in the selection rectangle
+     *
+     *\param pt the point to test
+     * 
+     *\return true, if the point is contain in selection rectangle, otherwise false.
+     */
+
+/*!
+     *\brief Test there is items in selection
+     *
+     *\return true is 1 item or more are in selection. Otherwise false
+     */
+
+/*!
+     *\brief Theme select calback. Apply theme and save parameters
+     *
+     */
+
+/*!
+     *\brief Update the selection bounding rectangle
+     *
+     */
+
+/*!
+     *\brief offset the position of all items in selection 
+     *
+     *\param x delta position in x axis
+     *\param y delta position in y axis
+     *
+     */
+
+/*!
+     *\brief return the paperjs classname of the selection 
+     *
+     *\return if only one item is selected, the function return the paperjs classname.
+     * otherwise and empty string or '*' to show multiple selection.
+     */
+
+/*!
+     *\brief return the paperjs content of the selection 
+     *
+     *\return if only one item is selected, the function return the paperjs content.
+     * otherwise and empty string or '*' to show multiple selection.
+     */
+
+/*!
+     *\brief return the selection position as an array [x,y]
+     *
+     *\return if the selection exist return top left corner of the selection rectangle 
+     * as an array [x,y]. Return null if there is no selection.
+     */
+
+/*!
+     *\brief return the selection size as an array [width,height]
+     *
+     *\return if the selection exist return width and height of the selection rectangle 
+     * as an array [width,height]. Return null if there is no selection.
+     */
+
+/*!
+     *\brief set content text of the current selection
+     *
+     */
+
+/*!
+     *\brief set the absolute position of the selection
+     *
+     */
+
+/*!
+     *\brief set the content text of a all selection item
+     *
+     */
+
+/*!
+     *\brief set the current orientation of the selection
+     *
+     *\param angle the new angle for the selection items orientation
+     *
+     */
+
+/*!
+     *\brief set the current scale of the selection
+     *
+     *\param s the new scale for the selection items scaling
+     *
+     */
+
+/*!
+  Copyright (c) 2015 Jed Watson.
+  Based on code that is Copyright 2013-2015, Facebook, Inc.
+  All rights reserved.
+*/
+
+/*!
+ * Adapted from jQuery UI core
+ *
+ * http://jqueryui.com
+ *
+ * Copyright 2014 jQuery Foundation and other contributors
+ * Released under the MIT license.
+ * http://jquery.org/license
+ *
+ * http://api.jqueryui.com/category/ui-core/
+ */
+
+/**
+ * @license React
+ * react-dom-client.production.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/**
+ * @license React
+ * react-dom.production.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/**
+ * @license React
+ * react-jsx-runtime.production.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/**
+ * @license React
+ * react.production.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+/**
+ * @license React
+ * scheduler.production.js
+ *
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */

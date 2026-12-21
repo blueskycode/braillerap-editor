@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/braillerap-editor/preview/static/css/main.fd84b841.css",
+    "main.js": "/braillerap-editor/preview/static/js/main.850f73d4.js",
+    "static/media/833.gif": "/braillerap-editor/preview/static/media/833.d09d77f3333ed62e40d7.gif",
+    "index.html": "/braillerap-editor/preview/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.fd84b841.css",
+    "static/js/main.850f73d4.js"
+  ]
+}
