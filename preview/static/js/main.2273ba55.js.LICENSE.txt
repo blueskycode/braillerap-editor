@@ -35,17 +35,6 @@
      */
 
 /*!
-     *\brief Apply a relative rotation to all items in selection
-     * The funtion apply a rotation given by the angle formed by the 2 vectors :
-     * center -> startpt
-     * center -> endpt
-     * 
-     *\param startpt the start point
-     *\param endpt the end point
-     *
-     */
-
-/*!
      *\brief Bring all item in selection to front (z order)
      *
      */
