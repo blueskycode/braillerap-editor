@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/braillerap-editor/preview/static/css/main.38e9dcee.css",
-    "main.js": "/braillerap-editor/preview/static/js/main.612caecc.js",
+    "main.js": "/braillerap-editor/preview/static/js/main.7884fd65.js",
     "static/media/roboto-condensed.ttf": "/braillerap-editor/preview/static/media/roboto-condensed.582fbc6df0f9da102d72.ttf",
     "static/media/rowdies-bold.ttf": "/braillerap-editor/preview/static/media/rowdies-bold.f6c68feeb6ab29aa9963.ttf",
     "static/media/833.gif": "/braillerap-editor/preview/static/media/833.d09d77f3333ed62e40d7.gif",
@@ -10,6 +10,6 @@
   },
   "entrypoints": [
     "static/css/main.38e9dcee.css",
-    "static/js/main.612caecc.js"
+    "static/js/main.7884fd65.js"
   ]
 }
